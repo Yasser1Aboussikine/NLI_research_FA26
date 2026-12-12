@@ -1,0 +1,8 @@
+-r requirements.txt
+# Install a compatible PyTorch build for your actual CUDA/CPU environment.
+# Historical exact versions are recorded per run in metrics.json.
+torch
+transformers
+sentencepiece
+protobuf
+arabert
