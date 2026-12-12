@@ -1,0 +1,9 @@
+model,seed_summary_matches,mean_std_matches,subset_summary_matches,rule_summary_matches
+arabert,True,True,True,True
+arabicbert,True,True,True,True
+camelbert_da,True,True,True,True
+darijabert,True,True,True,True
+marbert,True,True,True,True
+marbertv2,True,True,True,True
+mdeberta_v3,True,True,True,True
+xlm_roberta_base,True,True,True,True
