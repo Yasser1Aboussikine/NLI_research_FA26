@@ -1,0 +1,45 @@
+{
+  "model": "arabicbert",
+  "model_id": "asafaya/bert-base-arabic",
+  "seed": 44,
+  "epochs": 10,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "max_length": 128,
+  "best_epoch": 6,
+  "best_dev_macro_f1": 0.827474612208459,
+  "test": {
+    "accuracy": 0.5516014234875445,
+    "macro_f1": 0.557171320847255,
+    "loss": 2.1073887998289944
+  },
+  "drug_test": null,
+  "seconds": 34.92589092254639,
+  "train_examples": 512,
+  "dev_examples": 161,
+  "test_examples": 281,
+  "split_overlap": {
+    "premise": {
+      "train_dev": 0,
+      "train_test": 0,
+      "dev_test": 0
+    },
+    "post_id": {
+      "train_dev": 12,
+      "train_test": 23,
+      "dev_test": 7
+    }
+  },
+  "arabert_preprocess": false,
+  "versions": {
+    "python": "3.14.4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.20.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "cuda": "13.0",
+    "gpu": "NVIDIA A10"
+  },
+  "peak_cuda_memory_bytes": 2689913856
+}

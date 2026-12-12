@@ -1,0 +1,45 @@
+{
+  "model": "mdeberta_v3",
+  "model_id": "microsoft/mdeberta-v3-base",
+  "seed": 43,
+  "epochs": 10,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "max_length": 128,
+  "best_epoch": 1,
+  "best_dev_macro_f1": 0.16510903426791276,
+  "test": {
+    "accuracy": 0.34519572953736655,
+    "macro_f1": 0.17107583774250443,
+    "loss": NaN
+  },
+  "drug_test": null,
+  "seconds": 28.00059461593628,
+  "train_examples": 512,
+  "dev_examples": 161,
+  "test_examples": 281,
+  "split_overlap": {
+    "premise": {
+      "train_dev": 0,
+      "train_test": 0,
+      "dev_test": 0
+    },
+    "post_id": {
+      "train_dev": 12,
+      "train_test": 23,
+      "dev_test": 7
+    }
+  },
+  "arabert_preprocess": false,
+  "versions": {
+    "python": "3.14.4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.20.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "cuda": "13.0",
+    "gpu": "NVIDIA A10"
+  },
+  "peak_cuda_memory_bytes": 3383136256
+}

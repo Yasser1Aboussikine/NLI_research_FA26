@@ -1,0 +1,45 @@
+{
+  "model": "camelbert_da",
+  "model_id": "CAMeL-Lab/bert-base-arabic-camelbert-da",
+  "seed": 46,
+  "epochs": 10,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "max_length": 128,
+  "best_epoch": 6,
+  "best_dev_macro_f1": 0.7147263114244247,
+  "test": {
+    "accuracy": 0.6512455516014235,
+    "macro_f1": 0.6506191618019478,
+    "loss": 0.9785536026789082
+  },
+  "drug_test": null,
+  "seconds": 35.16439366340637,
+  "train_examples": 512,
+  "dev_examples": 161,
+  "test_examples": 281,
+  "split_overlap": {
+    "premise": {
+      "train_dev": 0,
+      "train_test": 0,
+      "dev_test": 0
+    },
+    "post_id": {
+      "train_dev": 12,
+      "train_test": 23,
+      "dev_test": 7
+    }
+  },
+  "arabert_preprocess": false,
+  "versions": {
+    "python": "3.14.4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.20.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "cuda": "13.0",
+    "gpu": "NVIDIA A10"
+  },
+  "peak_cuda_memory_bytes": 2288938496
+}
