@@ -102,6 +102,9 @@ def verify():
     for name, sha256 in manifest["results"].items():
         assert digest(ROOT / name) == sha256, f"Changed result: {name}"
     provenance = json.loads((ROOT / "notebook_provenance.json").read_text(encoding="utf-8"))
+    expected_notebooks = {"notebooks/00_eda.ipynb", "notebooks/exp01_results_validation.ipynb"}
+    assert {entry["path"] for entry in provenance["publication_notebooks"]} == expected_notebooks
+    assert {p.relative_to(ROOT).as_posix() for p in (ROOT / "notebooks").glob("*.ipynb")} == expected_notebooks, "Unexpected submission notebook"
     for notebook in provenance["publication_notebooks"]:
         path = ROOT / notebook["path"]
         assert hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest() == notebook["sha256"], path

@@ -13,12 +13,13 @@ The submission was finalized from Git commit `94d99a1`, preserving its ancestry.
 | CPU environment | `uv sync --locked --python 3.11` succeeded (CPython 3.11.17); `uv pip check` reports 113 compatible packages |
 | Notebook execution | Quantitative EDA and full public results-validation notebook executed successfully in a separate temporary copy using the locked environment |
 | Original notebook preservation | Submission notebook calculation/output cells were not overwritten by smoke-test execution; validation matches the original Git content |
-| Historical inspection | Schema/syntax and output-privacy checks passed; not re-executed because it requires private data |
+| Retained notebook set | Finalized quantitative EDA and results validation only; historical inspection preserved privately |
 | Privacy | Public metadata/prediction columns contain no source narratives or source-post IDs; notebook outputs contain no detected Arabic text samples or email addresses; recognized credential patterns were checked |
 | Archive identity | All 40 published metrics files match the OneDrive archive; private workbook SHA-256 matches its documented original |
-| Submission file scan | 344 candidate files checked with no credential-like values, private corpus columns or excluded binary artifacts detected; private-data ignore rules verified |
+| Submission file scan | Submission files checked with no credential-like values, private corpus columns or excluded binary artifacts detected; private-data and checkpoint ignore rules verified |
 | Integrity manifest | `artifact_integrity.json` covers every public result file; text hashes normalize CRLF to LF |
-| Recovery exclusions | Intermediate notebooks, reconstructed training wrapper, empty manuscript placeholder and private recovery originals excluded |
+| Recovery exclusions | Historical inspection duplicate, intermediate training notebooks, reconstructed wrappers, exported training HTML and private recovery originals excluded |
+| Checkpoint hosting | No model weights tracked; separate Hugging Face hosting planned, with checkpoint directories and weight files ignored |
 
 Repeat the read-only checks:
 

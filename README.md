@@ -12,7 +12,6 @@ data/processed/README.md               Private workbook provenance/access
 data/raw/README.md                     Raw-source availability
 notebooks/00_eda.ipynb                 Finalized quantitative dataset analysis
 notebooks/exp01_results_validation.ipynb  Finalized validation and summaries
-notebooks/read_data_recovered.ipynb    Historical inspection, redacted derivative
 src/train_nli.py                      Main training/evaluation implementation
 src/verify_submission.py              Read-only configuration/integrity checks
 src/import_exp01_local.py             Restore private workbook/full predictions
@@ -29,7 +28,7 @@ notebook_provenance.json              Notebook hashes and sources
 requirements*.txt, pyproject.toml, uv.lock  Environment declarations
 ```
 
-The private workbook, full-text predictions, checkpoints, `.venv/` and `results/local/` are ignored by Git. The empty manuscript placeholder was removed; no manuscript is included.
+The private workbook, full-text predictions, checkpoints, `.venv/` and `results/local/` are ignored by Git. Model checkpoints will be hosted separately on Hugging Face; GitHub retains numerical results and checkpoint audit reports.
 
 ## Methodology
 
@@ -80,31 +79,42 @@ Full local validation requires the exact private workbook and original full-text
 uv run --locked python src/import_exp01_local.py /path/to/original-backup.zip
 ```
 
-The university OneDrive `archive.zip`, containing `DarijaNLI_Backup/`, is an available local source. The importer requires exactly one workbook and 40 prediction files. See [data access](data/processed/README.md). Private artifacts are excluded from GitHub. The recovered workbook-inspection notebook requires that workbook; its saved publication outputs redact source-text samples.
+The university OneDrive `archive.zip`, containing `DarijaNLI_Backup/`, is an available local source. The importer requires exactly one workbook and 40 prediction files. See [data access](data/processed/README.md). Private artifacts are excluded from GitHub.
 
 ## Training reproduction (optional)
 
 Training was **not performed during finalization**. Install a hardware-compatible PyTorch build, then `uv pip install -r requirements-training.txt`. Training dependencies are separate from the locked CPU analysis environment. Each historical metrics file records Python 3.14.4, PyTorch 2.14.1+cu130, Transformers 5.20.1, NumPy 2.5.4, pandas 3.0.6, scikit-learn 1.9.1, CUDA 13.0 and NVIDIA A10. These are archived environment records; the analysis lock does not reproduce that GPU environment. Model revisions and tokenizer/preprocessor availability also affect reproduction.
 
-After restoring the private input, the archived protocol for one encoder is:
+`src/train_nli.py` is the sole training entry point and is self-contained apart from its third-party Python dependencies. Select an encoder with `--model`:
+
+| Model flag | Hugging Face model identifier |
+|---|---|
+| `marbert` | `UBC-NLP/MARBERT` |
+| `marbertv2` | `UBC-NLP/MARBERTv2` |
+| `darijabert` | `SI2M-Lab/DarijaBERT` |
+| `camelbert_da` | `CAMeL-Lab/bert-base-arabic-camelbert-da` |
+| `arabicbert` | `asafaya/bert-base-arabic` |
+| `arabert` | `aubmindlab/bert-base-arabertv02` |
+| `xlm_roberta_base` | `FacebookAI/xlm-roberta-base` |
+| `mdeberta_v3` | `microsoft/mdeberta-v3-base` |
+
+After restoring the private input and installing the training dependencies into `.venv`, run the archived protocol for one encoder. `--no-sync` uses that environment without removing the separately installed training packages:
 
 ```bash
-python src/train_nli.py --model marbert --seeds 42 43 44 45 46 --epochs 10 --batch-size 16 --lr 2e-5 --max-length 128
+uv run --no-sync python src/train_nli.py --model marbert --seeds 42 43 44 45 46 --epochs 10 --batch-size 16 --lr 2e-5 --max-length 128
 ```
 
 Run separately for `marbertv2`, `darijabert`, `camelbert_da`, `arabicbert`, `xlm_roberta_base` and `mdeberta_v3` to attempt their historical configurations. AraBERT requires:
 
 ```bash
-python src/train_nli.py --model arabert --seeds 42 43 44 45 46 --epochs 10 --batch-size 16 --lr 2e-5 --max-length 128 --arabert-preprocess
+uv run --no-sync python src/train_nli.py --model arabert --seeds 42 43 44 45 46 --epochs 10 --batch-size 16 --lr 2e-5 --max-length 128 --arabert-preprocess
 ```
 
 New training defaults to ignored `results/local/retraining/`, separate from public archives and imported private results. Use a fresh output directory per attempt; the selected directory can be overwritten by the training script. No independent external evaluation dataset was used in the 40 archived runs (`drug_test` is null).
 
 ## Provenance and publication limits
 
-The recovered model-specific training notebooks use three epochs and one seed, with no saved execution evidence. They are intermediate candidates and are excluded. The reconstructed baseline wrapper was removed. The finalized quantitative and validation notebooks are retained as repository-era analyses, with their calculations and saved outputs preserved. Final training used the Python script on VMs, not notebooks. There are no missing final training notebooks; the recovered script and exported results are the relevant training artifacts.
-
-An executed historical workbook inspection was recovered from a nested OneDrive ZIP. Its exact original remains private. The publication derivative declares path changes, removal of automatic installation, and source-sample redactions. See the [complete recovery table and search limits](NOTEBOOK_RECOVERY.md).
+Final training used `src/train_nli.py` on VMs, and results were exported. The submission retains the finalized EDA/quantitative analysis and results-validation notebooks, with their calculations and saved outputs preserved. Historical inspections, intermediate training notebooks, reconstructed wrappers and training HTML exports are excluded. Original private backups remain intact; the [recovery record](NOTEBOOK_RECOVERY.md) documents their provenance.
 
 No verified redistribution license or public dataset URL was supplied for the social-media narratives. Public files contain label-level metadata and numerical results. Narratives, source-post IDs, the workbook, full-text predictions and private manuscripts remain outside Git. Credential and private-output checks passed within the limits of pattern-based inspection. Historical metrics contain nonstandard JSON `NaN` values, deliberately preserved; use a tolerant parser. No new license is assigned to third-party materials.
 

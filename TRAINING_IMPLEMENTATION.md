@@ -1,6 +1,6 @@
 # Training implementation and archived configuration comparison
 
-`src/train_nli.py` is the main implementation. It replaces the old repository filename `src/exp01_train_nli.py`; no compatibility wrapper is retained. It was compared to the recovered `DarijaNLI_Backup/train_nli.py`, also present in the university OneDrive `archive.zip`.
+`src/train_nli.py` is the sole training entry point. It has no local module dependencies; its third-party dependencies are declared in `requirements-training.txt`. It was compared to the recovered `DarijaNLI_Backup/train_nli.py`, also present in the university OneDrive `archive.zip`.
 
 ## Source comparison
 

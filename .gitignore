@@ -7,6 +7,8 @@ data/processed/*
 results/local/
 **/best_model/
 **/checkpoint-*/
+checkpoints/
+*.ckpt
 *.safetensors
 *.bin
 *.pt
@@ -20,7 +22,6 @@ __pycache__/
 venv/
 .DS_Store
 Thumbs.db
-**/best_model/
-
-# Local model checkpoints and symbolic links
+# Model checkpoints stay outside Git; separate Hugging Face hosting is planned.
+# Ignore checkpoint directory symlinks as well as their contents.
 **/best_model
