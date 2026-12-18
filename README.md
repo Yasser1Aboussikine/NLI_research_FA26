@@ -1,69 +1,111 @@
-# NLI_research_FA26
+# DarijaNLI research submission
 
-Moroccan Darija Natural Language Inference — encoder comparison and reproducible analysis.
+Moroccan Darija natural language inference: an archived comparison of eight Transformer encoders. Researcher: Yasser Aboussikine. Supervisor: Dr. Asmae Mourhir.
 
-Researcher: Yasser Aboussikine. Supervisor: Dr. Asmae Mourhir.
+The main training implementation is **[`src/train_nli.py`](src/train_nli.py)**. Its training/evaluation logic matches the archived script; only its header and default data/output paths are adapted. All 40 saved configurations have been checked against it. See the [implementation comparison](TRAINING_IMPLEMENTATION.md), [submission verification](SUBMISSION_VERIFICATION.md), and [notebook recovery record](NOTEBOOK_RECOVERY.md).
 
-## Experiment index
-
-The existing draft contains one training experiment and two analyses of those same runs. They are kept under `exp01_`; future experiment numbers are reserved until the paper's experimental order is finalized.
-
-| Experiment | Data | Prompts | Notebooks | Source | Results | Status |
-|---|---|---|---|---|---|---|
-| 00 — EDA | [Processed data](data/processed/) | N/A | [00_eda](notebooks/00_eda.ipynb) | — | Notebook outputs | Recovered/adapted |
-| exp01 — Shared-protocol fine-tuning | [Pair metadata and access instructions](data/processed/) | [Not applicable](prompts/exp01_baseline.md) | [Baseline](notebooks/exp01_baseline.ipynb) | [Training script](src/exp01_train_nli.py) | [40 runs and aggregates](results/exp01_baseline/) | Original training completed |
-| exp01 — Existing results validation (Phase 1, Task 1.1) | Same benchmark | N/A | [Validation](notebooks/exp01_results_validation.ipynb) | Notebook | [Validation](results/exp01_baseline/validation/) | Public and full local checks executed |
-
-## Layout
+## Structure
 
 ```text
-data/
-  raw/                       # original crawl not supplied
-  processed/                 # public metadata; ignored local workbook
-prompts/                     # experiment-specific prompt records
-notebooks/                   # EDA, baseline, validation
-src/                         # training, local import and export scripts
-results/
-  exp01_baseline/            # eight encoders, five seeds, predictions and metrics
-  local/                     # ignored original full-text outputs and retraining
-paper/                       # reserved; no manuscript added yet
+data/processed/exp01_pair_metadata.csv  Public IDs, labels, rules, subsets, splits
+data/processed/README.md               Private workbook provenance/access
+data/raw/README.md                     Raw-source availability
+notebooks/00_eda.ipynb                 Finalized quantitative dataset analysis
+notebooks/exp01_results_validation.ipynb  Finalized validation and summaries
+notebooks/read_data_recovered.ipynb    Historical inspection, redacted derivative
+src/train_nli.py                      Main training/evaluation implementation
+src/verify_submission.py              Read-only configuration/integrity checks
+src/import_exp01_local.py             Restore private workbook/full predictions
+src/export_exp01_public.py            Export label-only public artifacts
+src/exp01_verify_checkpoints.py       Optional local checkpoint inspection
+results/exp01_baseline/<model>/seed_*/ Saved metrics, predictions, histories
+results/exp01_baseline/<model>/*.csv   Across-seed and group summaries
+results/exp01_baseline/figures/        Finalized figure
+results/exp01_baseline/validation*/   Public and original validation reports
+results/                             Existing checkpoint audit artifacts
+prompts/exp01_baseline.md             Why generative prompts do not apply
+artifact_integrity.json              SHA-256 manifest of all result files
+notebook_provenance.json              Notebook hashes and sources
+requirements*.txt, pyproject.toml, uv.lock  Environment declarations
 ```
 
-## Original experimental protocol
+The private workbook, full-text predictions, checkpoints, `.venv/` and `results/local/` are ignored by Git. The empty manuscript placeholder was removed; no manuscript is included.
 
-- 954 valid pairs: 512 train, 161 dev, 281 test.
-- Eight encoders, seeds 42–46; 40 runs.
-- Full fine-tuning, 10 epochs, batch size 16, AdamW (learning rate 2e-5), maximum length 128, best development macro-F1 checkpoint. Exact per-run versions/configurations are in `metrics.json`.
-- Five mDeBERTa-v3 runs failed with non-finite losses and constant predictions; retained for transparency, not treated as successful training.
-- Historical metrics JSON preserves the original Python `NaN` values; these are nonstandard JSON and may need tolerant parsers.
+## Methodology
 
-## Run the CPU analysis
+- Classify premise/hypothesis pairs as entailment (0), contradiction (1), or neutral (2).
+- Preserve the original fixed splits: 512 training, 161 development, 281 test pairs; 954 valid pairs after excluding one repeated header row.
+- Compare MARBERT, MARBERTv2, DarijaBERT, CAMeLBERT-DA, ArabicBERT, AraBERT v0.2, XLM-R base and mDeBERTa-v3 base. Exact model identifiers appear in the script and each `metrics.json`.
+- Five seeds (42–46) per encoder: 40 runs. Full fine-tuning for 10 epochs; batch size 16; maximum length 128; AdamW learning rate 2e-5; linear schedule with 10% warmup; gradient norm clipping 1.0; dynamic padding. AraBERT alone uses its optional preprocessor.
+- Select the first checkpoint achieving the highest development macro-F1, then load it for test evaluation. Test metrics do not select the checkpoint. Macro-F1 includes all three labels, including group-level scores. Across-seed standard deviation uses `ddof=1`.
 
-From the repository root, create a Python 3.11 environment and run:
+Saved configurations, predictions, reports, histories and summaries support the artifact checks. Optimizer/scheduler details come from the archived implementation, not separate per-run metadata. The archive does not establish the launch command or execution interface; **no claim is made that final experiments ran through notebooks**.
+
+## Main findings
+
+Existing test results, in percent. Macro-F1 includes sample standard deviation across five seeds. No models were retrained for submission.
+
+| Encoder | Accuracy | Macro-F1 ± SD | Status |
+|---|---:|---:|---|
+| MARBERT | 72.10 | 72.13 ± 2.28 | Highest mean on this fixed benchmark |
+| MARBERTv2 | 67.97 | 67.73 ± 2.70 | Completed |
+| DarijaBERT | 64.98 | 65.08 ± 1.32 | Completed |
+| CAMeLBERT-DA | 63.77 | 63.42 ± 3.36 | Completed |
+| ArabicBERT | 57.37 | 57.71 ± 2.59 | Completed |
+| AraBERT | 55.80 | 56.63 ± 1.79 | Preprocessor enabled |
+| XLM-R base | 56.58 | 56.25 ± 6.85 | Larger seed variation |
+| mDeBERTa-v3 base | 34.52 | 17.11 ± 0.00 | **Five failed runs:** non-finite losses and constant predictions |
+
+![Archived test macro-F1](results/exp01_baseline/figures/exp01_test_macro_f1.png)
+
+Failed runs remain for transparency and are not evidence of stable performance. Exact-premise overlap is zero, but shared source-post IDs occur across train/dev (12), train/test (23) and dev/test (7). Independence at the source-post level is therefore not established. Rule macro-F1 averages over three labels even when a rule contains only one reference class. Saved-artifact agreement does not validate semantic labels, explain failures, establish significance or guarantee reproduction from the original weights. These results concern this benchmark and fixed splits.
+
+## Reproduce analysis without training
+
+Use Python 3.11 and the committed uv lockfile:
 
 ```bash
-pip install -r requirements.txt
-jupyter lab
+uv sync --locked --python 3.11
+uv run --locked python src/verify_submission.py
+uv run --locked jupyter lab
 ```
 
-Open `notebooks/00_eda.ipynb` and `notebooks/exp01_results_validation.ipynb`. Public mode independently recomputes metrics from 11,240 label-level predictions and checks checkpoint selection/aggregation. It cannot recheck exact text or source-post overlap.
+Alternatively, create a Python 3.11 environment and run `pip install -r requirements.txt`. uv fixes transitive analysis dependencies; the requirements file supplies direct analysis pins.
 
-For the full local checks, restore the original workbook and full prediction files using the validated archive (if not already included in your local starter bundle):
+Open `notebooks/00_eda.ipynb` and `notebooks/exp01_results_validation.ipynb` from the root or `notebooks/`. Public mode checks 11,240 label-level predictions, per-class/group scores, checkpoint selection and summary aggregation. The validation notebook writes derived CSVs when executed; use a separate copy to preserve archived files byte-for-byte. The read-only verifier never writes results.
+
+Full local validation requires the exact private workbook and original full-text predictions:
 
 ```bash
-python src/import_exp01_local.py /path/to/DarijaNLI_Phase1_Validation.zip
+uv run --locked python src/import_exp01_local.py /path/to/original-backup.zip
 ```
 
-Both local paths are excluded by `.gitignore`. Run validation again in full mode. To train, see the opt-in cell of `notebooks/exp01_baseline.ipynb`; install a hardware-compatible PyTorch build and the training dependencies first. The training wrapper is newly created and was not used for the historical runs. Retraining was not performed during repository setup.
+The university OneDrive `archive.zip`, containing `DarijaNLI_Backup/`, is an available local source. The importer requires exactly one workbook and 40 prediction files. See [data access](data/processed/README.md). Private artifacts are excluded from GitHub. The recovered workbook-inspection notebook requires that workbook; its saved publication outputs redact source-text samples.
 
-## Data and publication
+## Training reproduction (optional)
 
-Original text is derived from social-media narratives. No verified redistribution license or public dataset URL was supplied. Public exports contain only pair IDs, labels, subset/rule/split metadata and numerical predictions. The original workbook and complete predictions remain local until redistribution is confirmed. The input SHA-256 and access instructions are in [data/processed/README.md](data/processed/README.md). Original validation reports are preserved under `validation_original/`; newly executed public checks are under `validation/`.
+Training was **not performed during finalization**. Install a hardware-compatible PyTorch build, then `uv pip install -r requirements-training.txt`. Training dependencies are separate from the locked CPU analysis environment. Each historical metrics file records Python 3.14.4, PyTorch 2.14.1+cu130, Transformers 5.20.1, NumPy 2.5.4, pandas 3.0.6, scikit-learn 1.9.1, CUDA 13.0 and NVIDIA A10. These are archived environment records; the analysis lock does not reproduce that GPU environment. Model revisions and tokenizer/preprocessor availability also affect reproduction.
 
-Checkpoints, private draft papers, supervisor annotations, and original raw crawl are not published. No license is assigned to third-party materials. Do not force-add ignored files.
+After restoring the private input, the archived protocol for one encoder is:
 
-## Results
+```bash
+python src/train_nli.py --model marbert --seeds 42 43 44 45 46 --epochs 10 --batch-size 16 --lr 2e-5 --max-length 128
+```
 
-![Test macro-F1 across encoders](results/exp01_baseline/figures/exp01_test_macro_f1.png)
+Run separately for `marbertv2`, `darijabert`, `camelbert_da`, `arabicbert`, `xlm_roberta_base` and `mdeberta_v3` to attempt their historical configurations. AraBERT requires:
 
-The newly generated figure summarizes archived metrics, not new training. Next: complete class/subset analysis, learning curves and manual error analysis.
+```bash
+python src/train_nli.py --model arabert --seeds 42 43 44 45 46 --epochs 10 --batch-size 16 --lr 2e-5 --max-length 128 --arabert-preprocess
+```
+
+New training defaults to ignored `results/local/retraining/`, separate from public archives and imported private results. Use a fresh output directory per attempt; the selected directory can be overwritten by the training script. No independent external evaluation dataset was used in the 40 archived runs (`drug_test` is null).
+
+## Provenance and publication limits
+
+The recovered model-specific training notebooks use three epochs and one seed, with no saved execution evidence. They are intermediate candidates and are excluded. The reconstructed baseline wrapper was removed. The finalized quantitative and validation notebooks are retained as repository-era analyses, with their calculations and saved outputs preserved. Final training notebooks were not recovered; available evidence does not establish that they existed.
+
+An executed historical workbook inspection was recovered from a nested OneDrive ZIP. Its exact original remains private. The publication derivative declares path changes, removal of automatic installation, and source-sample redactions. See the [complete recovery table and search limits](NOTEBOOK_RECOVERY.md).
+
+No verified redistribution license or public dataset URL was supplied for the social-media narratives. Public files contain label-level metadata and numerical results. Narratives, source-post IDs, the workbook, full-text predictions and private manuscripts remain outside Git. Credential and private-output checks passed within the limits of pattern-based inspection. Historical metrics contain nonstandard JSON `NaN` values, deliberately preserved; use a tolerant parser. No new license is assigned to third-party materials.
+
+Existing Git history and all experimental result files are preserved. The SHA-256 integrity manifest normalizes CRLF to LF for CSV/JSON text so checks work across platforms. Hash agreement establishes file integrity, not scientific authenticity.

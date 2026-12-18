@@ -48,7 +48,7 @@ def get_args():
     p.add_argument('--max-length', type = int, default = 128)
     p.add_argument('--gpu', type = int, default = 0)
     p.add_argument('--data', type = Path, default = Path(__file__).resolve().parents[1] / 'data' / 'processed' / 'data.xlsx')
-    p.add_argument('--output', type = Path, default = Path(__file__).resolve().parents[1] / 'results' / 'local' / 'exp01_baseline')
+    p.add_argument('--output', type = Path, default = Path(__file__).resolve().parents[1] / 'results' / 'local' / 'retraining')
     p.add_argument('--drug-test', type = Path, default = None, help = 'Optional independent labeled drug test file (CSV or XLSX)')
     p.add_argument('--arabert-preprocess', action = 'store_true', help = 'Apply original arabert preprocessor (installed via pip install arabert)')
     return p.parse_args()

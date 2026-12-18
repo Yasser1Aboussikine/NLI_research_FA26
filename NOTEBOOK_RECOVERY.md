@@ -1,0 +1,61 @@
+# Notebook recovery record — 2026-12-18
+
+Repository: `Yasser1Aboussikine/NLI_research_FA26`, based on `94d99a1`. Local checkout: `C:/Users/Yasser/NLI_research_FA26`. No models were trained, notebooks re-executed, commits created or changes published.
+
+## Recovery table
+
+Locations below are relative to `C:/Users/Yasser` unless identified as Git or D: paths.
+
+| Notebook | Original location | Purpose | Recovery status |
+|---|---|---|---|
+| read_data_recovered.ipynb | OneDrive university / DarijaNLI_Backup / darja-nli-important.zip :: darja-nli/notebooks/html_results/read_data_executed.ipynb | Historical workbook sheets, dimensions, missingness and duplicates | Executed archived original recovered; publication copy has disclosed path/privacy edits. Exact original retained privately. |
+| train_arabert.ipynb | Documents/Research/Everything/Notebooks; identical in Everything.zip and OneDrive DarijaNLI_Backup | AraBERT single-seed, three-epoch fine-tuning | Archived candidate recovered byte-for-byte; no execution counts or outputs. Intermediate protocol differs from final runs; excluded from submission, retained privately. Final executed version not recovered. |
+| train_darijabert.ipynb | Documents/Research/Everything/Notebooks; identical in Everything.zip and OneDrive DarijaNLI_Backup | DarijaBERT single-seed, three-epoch fine-tuning | Archived candidate recovered byte-for-byte; no execution counts or outputs. Intermediate protocol differs from final runs; excluded from submission, retained privately. Final executed version not recovered. |
+| train_marbert.ipynb | Documents/Research/Everything/Notebooks; identical in Everything.zip and OneDrive DarijaNLI_Backup | MARBERT single-seed, three-epoch fine-tuning | Archived candidate recovered byte-for-byte; no execution counts or outputs. Intermediate protocol differs from final runs; excluded from submission, retained privately. Final executed version not recovered. |
+| train_xlm_roberta_base.ipynb | Documents/Research/Everything/Notebooks; identical in Everything.zip and OneDrive DarijaNLI_Backup | XLM-R single-seed, three-epoch fine-tuning | Archived candidate recovered byte-for-byte; no execution counts or outputs. Intermediate protocol differs from final runs; excluded from submission, retained privately. Final executed version not recovered. |
+| train_nli.ipynb | Documents/Research/Everything/Notebooks; identical in Everything.zip | Earlier multi-model fine-tuning | Unexecuted intermediate recovered; excluded from submission, retained privately. Not evidence of final 40 runs. |
+| read_data.ipynb; read_data-checkpoint.ipynb | Documents/Research/Everything/Notebooks; Everything.zip; OneDrive important ZIP | Unexecuted workbook inspection | Identical code to executed recovered inspection; duplicate unexecuted copies excluded. |
+| 00_eda.ipynb | Git 2a1ff17: notebooks/00_eda.ipynb; submission ZIP | Finalized quantitative split/label/subset analysis | Retained code and saved outputs unchanged; provenance heading clarified. Repository-era analysis, not a recovered training-era original. |
+| exp01_results_validation.ipynb | Git 4fc0bf3: notebooks/exp01_results_validation.ipynb; submission ZIP | Finalized validation of 40 runs and quantitative summaries | Retained byte-for-byte with execution outputs. |
+| exp01_baseline.ipynb | Git 2a1ff17: notebooks/exp01_baseline.ipynb; submission ZIP | New training wrapper | Removed from submission as reconstructed; private pre-change copy retained. |
+| Untitled.ipynb; Untitled-checkpoint.ipynb | Documents/Research/Learning | Empty learning placeholders | Excluded; no experimental code or results. |
+| Final eight-encoder, five-seed training notebooks (names unknown) | Not found in available Git history, local notebook files, readable research archives, OneDrive backup or searched VM directories | Final ten-epoch / seeds 42–46 experiment | NOT RECOVERED. Historical results and training script remain; no notebook reconstructed or claimed original. A notebook may not have been used; available evidence cannot establish that. |
+
+## Evidence and search limits
+
+- Compared full file SHA-256 and code hashes, not just modification times. The four model-specific notebook candidates match across the research folder, Everything.zip and OneDrive. Matching copies establish archival identity; they do not prove these were executed or used for the final experiment.
+- The executed inspection has the same code hash as the unexecuted inspection, but includes three execution counts and four output objects. Original SHA-256: `2e39d7821813b90972d6c12008bfac473f2dafca4cf693d2d542ea21dbe963ac`.
+- Searched local filenames (including ignored and hidden files) in the user workspace and relevant D: research roots, university OneDrive backup, original research archives, the submission ZIP, and a mirrored research workspace. Personal OneDrive yielded no research notebook candidates. Cloud-only OneDrive version history was not available through a connected OneDrive tool; this search covers the accessible local backup.
+- Inspected all fetched Git branches and notebook history. Only the three repository-era notebooks were present in Git. The separate `Documents/Research/Experiments` Git directory has an unborn HEAD and no recoverable commits.
+- `Everything.zip` yields the same six notebook candidates. `darija_nli_full.tar`, `darija_nli_results.tar.gz`, and `darja-nli.tar` are truncated; sequential reads recovered no notebook entries before truncation. Their unreadable tails remain a recovery limit. `darija_nli_metrics.tar` contains no notebook. `DarijaNLI_Backup.zip` is missing its outer ZIP directory; its complete embedded important ZIP was salvaged and contains the same executed/unexecuted inspection notebooks. Source archives were not modified.
+- Read the ext filesystems of `C:/Users/Yasser/VirtualBox VMs/Slave 1_/Slave 1_.vdi`, `D:/Ubuntu 24.04.4.vdi` and `D:/kali-linux-2025.4-virtualbox-amd64/kali-linux-2025.4-virtualbox-amd64.vdi` without booting or mounting them writable. Recursive searches of `/home`, `/root`, `/opt`, `/srv`, `/tmp` found no notebooks. BIOS boot partitions were not searched; deleted files, swap, filesystem free space and other system directories were not forensically carved. An inaccessible registered VM has no usable disk location established by this search.
+
+## Privacy and path adaptations
+
+The exact executed inspection contains social-media source-text samples. Its byte-identical private recovery copy and all historical intermediate candidates are at `C:/Users/Yasser/notebook_recovery_audit/private_originals`, outside the submission. Do not publish that directory or its content-addressed recovery cache.
+
+The publication inspection removes the two saved first-five-row sample blocks, retaining dimensions, schema, missing values and duplicate counts. The source preview statement is replaced with a withheld-samples message so rerunning does not redisplay private text. Automatic pip installation is removed; dependencies come from `requirements.txt`. The workbook path now resolves `data/processed/data.xlsx` from the repository root or notebooks directory. All changes are declared in the opening cell; it is a publication derivative, not a byte-identical original. No execution results were fabricated or regenerated.
+
+The finalized quantitative EDA code and outputs remain unchanged. The finalized validation notebook is byte-identical to Git HEAD. It runs in public label-only mode without the private workbook; its original full-data checks require the existing import instructions. The recovered historical inspection requires the ignored private workbook and does not silently substitute metadata for original text. No private workbook is added to this repository.
+
+All publication notebooks were reviewed for credential patterns, contact details, local private paths and source-text previews. No credentials were detected; the known source-text samples were redacted. Automated pattern checks cannot prove the absence of all personal data. Original outputs and candidate files remain private rather than being silently stripped from the recovered originals.
+
+## Exclusions
+
+No checkpoints, empty placeholders, unexecuted duplicate inspections, or three-epoch intermediate training notebooks were added to the submission. The reconstructed baseline notebook was removed. The four historical model-specific notebooks and earlier multi-model notebook remain available in the private recovery folder for audit; they must not be cited as the final ten-epoch, five-seed experiment. Existing experimental metrics, predictions, training histories, validation reports and training script are retained.
+
+Machine-readable publication hashes and source locations are in `notebook_provenance.json`. The complete local candidate inventory and VM search record are outside the repository in `C:/Users/Yasser/notebook_recovery_audit`.
+
+## Verification
+
+98 checks passed. All three publication notebooks pass notebook schema validation and Python syntax compilation. The validation notebook matches the Git HEAD blob byte-for-byte; the quantitative EDA code and output cells match the pre-change copy. Independent CPU-only calculations confirmed saved test accuracy, three-label macro-F1 and development checkpoint selection for all 40 runs (11,240 predictions). Mirrored archival notebook files match the local candidates. Publication notebook outputs contain no detected email addresses, Arabic source-text excerpts or recognized credential patterns. `git diff --check` passed. These checks did not execute notebook cells, download model weights, retrain, or establish that the missing final notebooks ever existed. Detailed check results are retained privately in `notebook_recovery_audit/verification.json`.
+
+## Additional source checked: university OneDrive archive.zip
+
+At the user's request, inspected `C:/Users/Yasser/OneDrive - Al Akhawayn University in Ifrane/archive.zip`, including `DarijaNLI_Backup` and its nested `darja-nli-important.zip`. The outer archive is readable (19,467,091,420 bytes). All four training notebook members are SHA-256 identical to the previously recovered candidates. Each specifies `EPOCHS=3` and `SEED=42`, and has zero saved execution counts and output objects. This does not prove they were never run, but it supplies no execution evidence and does not match the final ten-epoch, five-seed protocol. They remain archived historical candidates rather than confirmed final training notebooks.
+
+The nested ZIP contains the same previously recovered executed and unexecuted workbook inspections, also byte-identical. No additional notebook versions were found in these two ZIPs. The outer archive contains the 40 final run metrics and `DarijaNLI_Backup/train_nli.py`; that script defaults to ten epochs and seeds 42–46, consistent with the saved final protocol. This supports the script as a relevant final training artifact, but does not by itself establish how the final jobs were launched or recover a missing notebook. The archive was read without extracting model weights or executing code. Per-member hashes and comparison results are retained privately in `notebook_recovery_audit/archive_zip_notebook_check.json`. No submission notebooks were added or replaced following this comparison.
+
+## Submission finalization
+
+The main implementation is now `src/train_nli.py`, renamed from `src/exp01_train_nli.py`. Its archived training/evaluation logic is preserved, with repository input paths and a separate ignored retraining output path. The archived-source AST comparison and all 40 configuration matches are documented in `TRAINING_IMPLEMENTATION.md` and `training_configuration_audit.json`. The finalization checks executed only the public quantitative and validation analyses in a separate temporary copy; saved submission notebook outputs and all experimental results were preserved. The earlier statements about not executing notebooks and not committing refer to the recovery phase; the user subsequently authorized submission finalization, commit and push. No claim is made that final training used notebooks. See `SUBMISSION_VERIFICATION.md` for verification scope.

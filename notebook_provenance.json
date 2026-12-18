@@ -1,0 +1,79 @@
+{
+  "base_commit": "94d99a1",
+  "publication_notebooks": [
+    {
+      "path": "notebooks/00_eda.ipynb",
+      "sha256": "edbc3e3103d9fe9939d7a514a5b33f8c7f4952da14dc2dd8d1eba7eedaec9b9d"
+    },
+    {
+      "path": "notebooks/exp01_results_validation.ipynb",
+      "sha256": "d4b5bb38a8b3f9f474d130527b1185da7d25265a420065a6415ad6c7a36f7e51"
+    },
+    {
+      "path": "notebooks/read_data_recovered.ipynb",
+      "sha256": "3b190253e02c55fb2fa964844eaf6b300dada9e67c7c014d814eee277917d5ab"
+    }
+  ],
+  "recovered_original_sha256": "2e39d7821813b90972d6c12008bfac473f2dafca4cf693d2d542ea21dbe963ac",
+  "historical_candidates": [
+    {
+      "location": "C:\\Users\\Yasser\\Documents\\Research\\Everything\\Notebooks\\read_data.ipynb",
+      "sha256": "c4b2d7099b39b2f220ed8b8fe8c6203fda244a43480bb5258a370c3895916cf8",
+      "date": "2026-10-17T16:12:23.502490",
+      "executed": 0,
+      "outputs": 0
+    },
+    {
+      "location": "C:\\Users\\Yasser\\Documents\\Research\\Everything\\Notebooks\\train_arabert.ipynb",
+      "sha256": "30d0644cab982e34cc3654de130ca344c0b99d5442a5814510e804547f8aa49e",
+      "date": "2026-10-18T00:55:08.321785",
+      "executed": 0,
+      "outputs": 0
+    },
+    {
+      "location": "C:\\Users\\Yasser\\Documents\\Research\\Everything\\Notebooks\\train_darijabert.ipynb",
+      "sha256": "002fb1699bb18ee309e6698158ceddec3b33ea28e62e46f3c7d32d9e27d37ff1",
+      "date": "2026-10-18T00:54:52.486099",
+      "executed": 0,
+      "outputs": 0
+    },
+    {
+      "location": "C:\\Users\\Yasser\\Documents\\Research\\Everything\\Notebooks\\train_marbert.ipynb",
+      "sha256": "0925d9366e1250f4d613033d1733331306cca506e5153fed30b4ac12b35da1e9",
+      "date": "2026-10-18T00:54:58.631365",
+      "executed": 0,
+      "outputs": 0
+    },
+    {
+      "location": "C:\\Users\\Yasser\\Documents\\Research\\Everything\\Notebooks\\train_nli.ipynb",
+      "sha256": "82f0704af204cd71799b34dfb0a188064807e829b7c5634697fd79acd495b736",
+      "date": "2026-10-17T19:24:29.684140",
+      "executed": 0,
+      "outputs": 0
+    },
+    {
+      "location": "C:\\Users\\Yasser\\Documents\\Research\\Everything\\Notebooks\\train_xlm_roberta_base.ipynb",
+      "sha256": "116750fe24ffb09f35ef8a5695a2fc43be52ab755e29e7ea0c7f1ce1a912dab6",
+      "date": "2026-10-18T00:54:44.038949",
+      "executed": 0,
+      "outputs": 0
+    },
+    {
+      "location": "C:\\Users\\Yasser\\Documents\\Research\\Everything\\Notebooks\\.ipynb_checkpoints\\read_data-checkpoint.ipynb",
+      "sha256": "c4b2d7099b39b2f220ed8b8fe8c6203fda244a43480bb5258a370c3895916cf8",
+      "date": "2026-10-17T16:12:23.502490",
+      "executed": 0,
+      "outputs": 0
+    },
+    {
+      "location": "C:\\Users\\Yasser\\OneDrive - Al Akhawayn University in Ifrane\\DarijaNLI_Backup\\darja-nli-important.zip::darja-nli/notebooks/html_results/read_data_executed.ipynb",
+      "sha256": "2e39d7821813b90972d6c12008bfac473f2dafca4cf693d2d542ea21dbe963ac",
+      "date": "(2026, 10, 17, 16, 20, 38)",
+      "executed": 3,
+      "outputs": 4
+    }
+  ],
+  "hash_normalization": "CRLF to LF for notebook JSON",
+  "main_training_implementation": "src/train_nli.py",
+  "training_interface_limit": "Final launch commands and notebook execution are not established by available evidence"
+}
