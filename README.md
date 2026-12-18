@@ -8,7 +8,7 @@ Moroccan Darija natural language inference research by Yasser Aboussikine, super
 
 ```text
 data/processed/exp01_pair_metadata.csv    Public benchmark metadata
-notebooks/00_eda.ipynb                   Finalized EDA and quantitative analysis
+notebooks/exp01_quantitative_analysis.ipynb                   Finalized EDA and quantitative analysis
 notebooks/exp01_results_validation.ipynb  Finalized results validation
 src/train_nli.py                         Training and evaluation entry point
 src/verify_submission.py                 Read-only configuration/integrity checks
@@ -79,7 +79,7 @@ uv run --locked jupyter lab
 
 Alternatively, install the analysis dependencies with `pip install -r requirements.txt` in a Python 3.11 environment.
 
-Open `notebooks/00_eda.ipynb` for dataset analysis and `notebooks/exp01_results_validation.ipynb` for validation of 11,240 predictions, classification reports, confusion matrices, group metrics, checkpoint selection and seed aggregation. Run from the repository root or `notebooks/`. The validation notebook writes derived validation CSVs; run it in a copy when preserving every archived file byte-for-byte. `src/verify_submission.py` performs read-only checks.
+Open `notebooks/exp01_quantitative_analysis.ipynb` for dataset analysis and `notebooks/exp01_results_validation.ipynb` for validation of 11,240 predictions, classification reports, confusion matrices, group metrics, checkpoint selection and seed aggregation. Run from the repository root or `notebooks/`. The validation notebook writes derived validation CSVs; run it in a copy when preserving every archived file byte-for-byte. `src/verify_submission.py` performs read-only checks.
 
 ## Dataset access
 

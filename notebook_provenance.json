@@ -2,8 +2,8 @@
   "base_commit": "94d99a1",
   "publication_notebooks": [
     {
-      "path": "notebooks/00_eda.ipynb",
-      "sha256": "cfb8429d800746db204765629c7eb5616e56314b07c1f7ee9bf8cbea08e9e555"
+      "path": "notebooks/exp01_quantitative_analysis.ipynb",
+      "sha256": "1edb72923d7e3239a9b828322b97ac838614e9a493423b4aa1cefc89de1f4579"
     },
     {
       "path": "notebooks/exp01_results_validation.ipynb",
