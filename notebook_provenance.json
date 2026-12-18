@@ -75,5 +75,13 @@
   ],
   "hash_normalization": "CRLF to LF for notebook JSON",
   "main_training_implementation": "src/train_nli.py",
-  "training_interface_limit": "Final launch commands and notebook execution are not established by available evidence"
+  "training_execution": {
+    "implementation": "src/train_nli.py",
+    "environment": "virtual machines",
+    "results": "exported after script execution",
+    "used_training_notebooks": false,
+    "final_training_notebook_status": "not applicable; no notebooks used",
+    "provenance": "researcher confirmation on 2026-12-18",
+    "remaining_limit": "exact historical command lines were not recovered from archive"
+  }
 }

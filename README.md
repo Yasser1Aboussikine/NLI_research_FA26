@@ -2,7 +2,7 @@
 
 Moroccan Darija natural language inference: an archived comparison of eight Transformer encoders. Researcher: Yasser Aboussikine. Supervisor: Dr. Asmae Mourhir.
 
-The main training implementation is **[`src/train_nli.py`](src/train_nli.py)**. Its training/evaluation logic matches the archived script; only its header and default data/output paths are adapted. All 40 saved configurations have been checked against it. See the [implementation comparison](TRAINING_IMPLEMENTATION.md), [submission verification](SUBMISSION_VERIFICATION.md), and [notebook recovery record](NOTEBOOK_RECOVERY.md).
+The final experiments were run with **[`src/train_nli.py`](src/train_nli.py)** on virtual machines, and the results were exported. The researcher confirmed this execution workflow; training notebooks were not used. Its training/evaluation logic matches the archived script; only its header and default data/output paths are adapted. All 40 saved configurations have been checked against it. See the [implementation comparison](TRAINING_IMPLEMENTATION.md), [submission verification](SUBMISSION_VERIFICATION.md), and [notebook recovery record](NOTEBOOK_RECOVERY.md).
 
 ## Structure
 
@@ -39,7 +39,7 @@ The private workbook, full-text predictions, checkpoints, `.venv/` and `results/
 - Five seeds (42–46) per encoder: 40 runs. Full fine-tuning for 10 epochs; batch size 16; maximum length 128; AdamW learning rate 2e-5; linear schedule with 10% warmup; gradient norm clipping 1.0; dynamic padding. AraBERT alone uses its optional preprocessor.
 - Select the first checkpoint achieving the highest development macro-F1, then load it for test evaluation. Test metrics do not select the checkpoint. Macro-F1 includes all three labels, including group-level scores. Across-seed standard deviation uses `ddof=1`.
 
-Saved configurations, predictions, reports, histories and summaries support the artifact checks. Optimizer/scheduler details come from the archived implementation, not separate per-run metadata. The archive does not establish the launch command or execution interface; **no claim is made that final experiments ran through notebooks**.
+Saved configurations, predictions, reports, histories and summaries support the artifact checks. Optimizer/scheduler details come from the archived implementation, not separate per-run metadata. The researcher confirms that the final experiments used the Python script on VMs. The exact historical command lines were not recovered from the archive.
 
 ## Main findings
 
@@ -102,7 +102,7 @@ New training defaults to ignored `results/local/retraining/`, separate from publ
 
 ## Provenance and publication limits
 
-The recovered model-specific training notebooks use three epochs and one seed, with no saved execution evidence. They are intermediate candidates and are excluded. The reconstructed baseline wrapper was removed. The finalized quantitative and validation notebooks are retained as repository-era analyses, with their calculations and saved outputs preserved. Final training notebooks were not recovered; available evidence does not establish that they existed.
+The recovered model-specific training notebooks use three epochs and one seed, with no saved execution evidence. They are intermediate candidates and are excluded. The reconstructed baseline wrapper was removed. The finalized quantitative and validation notebooks are retained as repository-era analyses, with their calculations and saved outputs preserved. Final training used the Python script on VMs, not notebooks. There are no missing final training notebooks; the recovered script and exported results are the relevant training artifacts.
 
 An executed historical workbook inspection was recovered from a nested OneDrive ZIP. Its exact original remains private. The publication derivative declares path changes, removal of automatic installation, and source-sample redactions. See the [complete recovery table and search limits](NOTEBOOK_RECOVERY.md).
 
