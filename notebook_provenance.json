@@ -3,11 +3,11 @@
   "publication_notebooks": [
     {
       "path": "notebooks/exp01_quantitative_analysis.ipynb",
-      "sha256": "1edb72923d7e3239a9b828322b97ac838614e9a493423b4aa1cefc89de1f4579"
+      "sha256": "7ad87606263d66b900f299c5152cbb161a870ac11b3826ea3d0ae230430a5158"
     },
     {
       "path": "notebooks/exp01_results_validation.ipynb",
-      "sha256": "d4b5bb38a8b3f9f474d130527b1185da7d25265a420065a6415ad6c7a36f7e51"
+      "sha256": "828e0073d237fd7bf78e5e20a7bcccd7be6ac91e179a6e772d7e69a86c141864"
     }
   ],
   "hash_normalization": "CRLF to LF for notebook JSON",
