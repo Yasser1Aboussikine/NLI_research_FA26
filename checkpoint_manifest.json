@@ -1,0 +1,1422 @@
+{
+  "repo_id": "Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints",
+  "checkpoints": [
+    {
+      "model": "arabert",
+      "seed": 42,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabert/seed_42",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 911,
+          "sha256": "1a8ee7fc8aab10dccf09b609ba840cca466657386b61d91840378c72331534c8"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 540806148,
+          "sha256": "d3e4d6db9534a91c577bf728059e8a5a7fcbf62f61d4017602b8ae07e4ecf53d"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 1776960,
+          "sha256": "c040426369d602441fe2e3ea21287907944474ac0ad4bbd7bb69bdd9bed4bc9f"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 480,
+          "sha256": "72e0dad2b800a9b128eab62bb51c0fd129b06530f2f430a67f31eb0a98a68088"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 135195651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabert",
+      "seed": 43,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabert/seed_43",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 911,
+          "sha256": "1a8ee7fc8aab10dccf09b609ba840cca466657386b61d91840378c72331534c8"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 540806148,
+          "sha256": "43b5f603419c76692c74b844b804e0cf24e51fcac1c8631597b4f921883c6e73"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 1776960,
+          "sha256": "c040426369d602441fe2e3ea21287907944474ac0ad4bbd7bb69bdd9bed4bc9f"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 480,
+          "sha256": "72e0dad2b800a9b128eab62bb51c0fd129b06530f2f430a67f31eb0a98a68088"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 135195651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabert",
+      "seed": 44,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabert/seed_44",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 911,
+          "sha256": "1a8ee7fc8aab10dccf09b609ba840cca466657386b61d91840378c72331534c8"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 540806148,
+          "sha256": "42f45305c3a911e880ae41e750f4d533a80f1da229c78204b397e8b12c6f0d0a"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 1776960,
+          "sha256": "c040426369d602441fe2e3ea21287907944474ac0ad4bbd7bb69bdd9bed4bc9f"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 480,
+          "sha256": "72e0dad2b800a9b128eab62bb51c0fd129b06530f2f430a67f31eb0a98a68088"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 135195651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabert",
+      "seed": 45,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabert/seed_45",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 911,
+          "sha256": "1a8ee7fc8aab10dccf09b609ba840cca466657386b61d91840378c72331534c8"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 540806148,
+          "sha256": "22e0c8aa1d3fc583e9fd0eca872cb6a6318271fbdcdf7950462d755359aa072a"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 1776960,
+          "sha256": "c040426369d602441fe2e3ea21287907944474ac0ad4bbd7bb69bdd9bed4bc9f"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 480,
+          "sha256": "72e0dad2b800a9b128eab62bb51c0fd129b06530f2f430a67f31eb0a98a68088"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 135195651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabert",
+      "seed": 46,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabert/seed_46",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 911,
+          "sha256": "1a8ee7fc8aab10dccf09b609ba840cca466657386b61d91840378c72331534c8"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 540806148,
+          "sha256": "1ec615fbe1160de326b2a8e70c0ba54f7c2f4f6a3547a98ac0784e9816553925"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 1776960,
+          "sha256": "c040426369d602441fe2e3ea21287907944474ac0ad4bbd7bb69bdd9bed4bc9f"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 480,
+          "sha256": "72e0dad2b800a9b128eab62bb51c0fd129b06530f2f430a67f31eb0a98a68088"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 135195651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabicbert",
+      "seed": 42,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabicbert/seed_42",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 969,
+          "sha256": "0d8823b2f7cfc381fdc282a1eeb1121a09700018f5e79f755c29a0469c7d150d"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 442502140,
+          "sha256": "32a45760fa0bb7dc12d266def4e0422cc261bc9e1a310533606a06a614d64e98"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 837390,
+          "sha256": "7dbcedbedad062caaaeb75d0a355027c08f465b4f4c7bbc5859e2a30411caf93"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 410,
+          "sha256": "3582fb99b3cf08171c312569cd8c4fb726fd56470a5cda991aca65bd56a00820"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 110619651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabicbert",
+      "seed": 43,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabicbert/seed_43",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 969,
+          "sha256": "0d8823b2f7cfc381fdc282a1eeb1121a09700018f5e79f755c29a0469c7d150d"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 442502140,
+          "sha256": "51e9b92b18580493b44edaa5c7584901b403e6bc7a2e68d0051b2b3b9c27c253"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 837390,
+          "sha256": "7dbcedbedad062caaaeb75d0a355027c08f465b4f4c7bbc5859e2a30411caf93"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 410,
+          "sha256": "3582fb99b3cf08171c312569cd8c4fb726fd56470a5cda991aca65bd56a00820"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 110619651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabicbert",
+      "seed": 44,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabicbert/seed_44",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 969,
+          "sha256": "0d8823b2f7cfc381fdc282a1eeb1121a09700018f5e79f755c29a0469c7d150d"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 442502140,
+          "sha256": "d6532c549c4199bcb697357d18d91a4dfd87dc74ee8d174e2cc9c304307034bc"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 837390,
+          "sha256": "7dbcedbedad062caaaeb75d0a355027c08f465b4f4c7bbc5859e2a30411caf93"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 410,
+          "sha256": "3582fb99b3cf08171c312569cd8c4fb726fd56470a5cda991aca65bd56a00820"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 110619651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabicbert",
+      "seed": 45,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabicbert/seed_45",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 969,
+          "sha256": "0d8823b2f7cfc381fdc282a1eeb1121a09700018f5e79f755c29a0469c7d150d"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 442502140,
+          "sha256": "4efc0aad8b56d515177a8e7d04e0ff26a69fbca1ad525a403d1bcf349b2fb98b"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 837390,
+          "sha256": "7dbcedbedad062caaaeb75d0a355027c08f465b4f4c7bbc5859e2a30411caf93"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 410,
+          "sha256": "3582fb99b3cf08171c312569cd8c4fb726fd56470a5cda991aca65bd56a00820"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 110619651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "arabicbert",
+      "seed": 46,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/arabicbert/seed_46",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 969,
+          "sha256": "0d8823b2f7cfc381fdc282a1eeb1121a09700018f5e79f755c29a0469c7d150d"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 442502140,
+          "sha256": "bcd32e850150b5887c635fd5acfad09c64dfdb3b69ecb083819ad3fc587d91a9"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 837390,
+          "sha256": "7dbcedbedad062caaaeb75d0a355027c08f465b4f4c7bbc5859e2a30411caf93"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 410,
+          "sha256": "3582fb99b3cf08171c312569cd8c4fb726fd56470a5cda991aca65bd56a00820"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 110619651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "camelbert_da",
+      "seed": 42,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/camelbert_da/seed_42",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 946,
+          "sha256": "6767b161a4d51e0a1cfe851be92a8d67a6e2189c561492e2b26a5c7fcf01bac1"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 436358132,
+          "sha256": "df1b0f57e5c04281731b1bd6cc4ce4d4507a9b48f2bf9df85299dfc1b9c301c3"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 776182,
+          "sha256": "b0c47c4e72d0c88bcf7b78a79d881e339ae32965f098eb0cd798c5b2d2c09791"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 411,
+          "sha256": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 109083651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "camelbert_da",
+      "seed": 43,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/camelbert_da/seed_43",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 946,
+          "sha256": "6767b161a4d51e0a1cfe851be92a8d67a6e2189c561492e2b26a5c7fcf01bac1"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 436358132,
+          "sha256": "9cb112ec9057929edcd1b6db9909fb59453af33e9c4bf61a91979e9edfe1563b"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 776182,
+          "sha256": "b0c47c4e72d0c88bcf7b78a79d881e339ae32965f098eb0cd798c5b2d2c09791"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 411,
+          "sha256": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 109083651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "camelbert_da",
+      "seed": 44,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/camelbert_da/seed_44",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 946,
+          "sha256": "6767b161a4d51e0a1cfe851be92a8d67a6e2189c561492e2b26a5c7fcf01bac1"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 436358132,
+          "sha256": "f92f2128809c664d42f84e20b177a58bec18bad7ac75896d635f2d6e69cbd3d3"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 776182,
+          "sha256": "b0c47c4e72d0c88bcf7b78a79d881e339ae32965f098eb0cd798c5b2d2c09791"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 411,
+          "sha256": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 109083651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "camelbert_da",
+      "seed": 45,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/camelbert_da/seed_45",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 946,
+          "sha256": "6767b161a4d51e0a1cfe851be92a8d67a6e2189c561492e2b26a5c7fcf01bac1"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 436358132,
+          "sha256": "23195ce96a4816afa688d0381c04a6232fa3ba3c083de0f52a5faf9afdb34c49"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 776182,
+          "sha256": "b0c47c4e72d0c88bcf7b78a79d881e339ae32965f098eb0cd798c5b2d2c09791"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 411,
+          "sha256": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 109083651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "camelbert_da",
+      "seed": 46,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/camelbert_da/seed_46",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 946,
+          "sha256": "6767b161a4d51e0a1cfe851be92a8d67a6e2189c561492e2b26a5c7fcf01bac1"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 436358132,
+          "sha256": "61f327be8914ca1b1374e490a70fc32c8b9af99284105f6e717f570ad24f9cac"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 776182,
+          "sha256": "b0c47c4e72d0c88bcf7b78a79d881e339ae32965f098eb0cd798c5b2d2c09791"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 411,
+          "sha256": "e3c8cc29b9f63c74f8e17b2ca26e4d110653ea87d67bc3fd6194235acbf2c7eb"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 109083651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "darijabert",
+      "seed": 42,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/darijabert/seed_42",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1201,
+          "sha256": "8d429eb856d0cd5bb9c76672841edfa6f8d53860ed12bf2d006167dd80e37639"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 589958148,
+          "sha256": "c4f7aef3283b90862880ee53a646f93fbd06b8df7f16d14f8e7957351c397bbb"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2150432,
+          "sha256": "af7a6b45ca8266ddeef09d08606c4c255803c1ddb360dd6a7ce4b6a162c77d06"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 147483651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "darijabert",
+      "seed": 43,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/darijabert/seed_43",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1201,
+          "sha256": "8d429eb856d0cd5bb9c76672841edfa6f8d53860ed12bf2d006167dd80e37639"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 589958148,
+          "sha256": "1e715e15616d7c4f9c388ed4be400d3bc0963df5520a8b4d75e08f1859929cec"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2150432,
+          "sha256": "af7a6b45ca8266ddeef09d08606c4c255803c1ddb360dd6a7ce4b6a162c77d06"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 147483651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "darijabert",
+      "seed": 44,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/darijabert/seed_44",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1201,
+          "sha256": "8d429eb856d0cd5bb9c76672841edfa6f8d53860ed12bf2d006167dd80e37639"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 589958148,
+          "sha256": "6b3bd04cd0f2128cdc6ae6d71859f21ff424fcbf98e204513b3743973e5ca6e5"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2150432,
+          "sha256": "af7a6b45ca8266ddeef09d08606c4c255803c1ddb360dd6a7ce4b6a162c77d06"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 147483651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "darijabert",
+      "seed": 45,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/darijabert/seed_45",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1201,
+          "sha256": "8d429eb856d0cd5bb9c76672841edfa6f8d53860ed12bf2d006167dd80e37639"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 589958148,
+          "sha256": "786c19201044ca25b985bff28c8276e879ed54b4d5508c95f286eb846d04efc3"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2150432,
+          "sha256": "af7a6b45ca8266ddeef09d08606c4c255803c1ddb360dd6a7ce4b6a162c77d06"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 147483651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "darijabert",
+      "seed": 46,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/darijabert/seed_46",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1201,
+          "sha256": "8d429eb856d0cd5bb9c76672841edfa6f8d53860ed12bf2d006167dd80e37639"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 589958148,
+          "sha256": "d0086656af0e3edf2009bac2ae08b08543b54d2b512e45479c38d40e53c41399"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2150432,
+          "sha256": "af7a6b45ca8266ddeef09d08606c4c255803c1ddb360dd6a7ce4b6a162c77d06"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 147483651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbert",
+      "seed": 42,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbert/seed_42",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "3f0ff49a4cc7d2c3df550e4f8994d48a31a6a02649225c3802e9f6fc6cb6cfea"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbert",
+      "seed": 43,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbert/seed_43",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "032fa1f6eace8ce35f012a9f19a62039b0f7f37606428f04068b569325f46bbf"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbert",
+      "seed": 44,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbert/seed_44",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "4dfbefd00ce28ef4c52f2ed537eebf2823166fe0142203bdc67b2c221162ccae"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbert",
+      "seed": 45,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbert/seed_45",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "f807c5f83db0e377f686e97cf5616526292d96d5ca19116b1731894d7ae7e439"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbert",
+      "seed": 46,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbert/seed_46",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "1638a15c7d9bd11362a4458cf07752fff1b59c17e65bed8917e92cad42a14bc2"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbertv2",
+      "seed": 42,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbertv2/seed_42",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "2ae8efb013a17f93353a93d8225e7f65292dd52c329b31096a5ffc63adf10426"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbertv2",
+      "seed": 43,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbertv2/seed_43",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "b040ea4d61b0ec468c9795464e725619b131083a571e61f6e0b8be28a354dac0"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbertv2",
+      "seed": 44,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbertv2/seed_44",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "8c2ad7aeb8261b02f1ccc8883fc0b4a32f6bedb8f590b30739e68c973b904bee"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbertv2",
+      "seed": 45,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbertv2/seed_45",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "962c017ff3570e390a1b80a69d51423839edae91369ce9c705fada4b3bd51384"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "marbertv2",
+      "seed": 46,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/marbertv2/seed_46",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1179,
+          "sha256": "79d62d3ab6a872cf559c869213408101228309b1351719f0921c4ff0e975cf07"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 651398148,
+          "sha256": "b4f4012ce58d0c0d8b304ab131ee3c5005bff59a57db78465525d525ac325966"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 2691333,
+          "sha256": "f13ff54560936bb480cce6ce2af0fb87b4d67a6083a94cf91e53001998d1131d"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 431,
+          "sha256": "a65197c074e6f2e024076eed2c93f71b32b67bbbd6fbb91fed27bdab1e3b515b"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 162843651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "mdeberta_v3",
+      "seed": 42,
+      "valid": false,
+      "status": "invalid_nan_weights",
+      "remote_directory": "invalid/mdeberta_v3/seed_42",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1097,
+          "sha256": "2b285ae130609b90ed823311b8afcc4d9d09e9347c9b6bbae8d51a59d7da4af7"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 557647846,
+          "sha256": "2b6e808e650ad386410ac0911ba2c4136346d3d0ccb7f09daba52ace59865b7a"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 16034114,
+          "sha256": "acadd7d076a55a97edf9fb0521a0a2e9cf8cbbdd62e4d793f2aa3d1900916356"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 2928,
+          "sha256": "c12b7b3bab6cd638f70b203daf1438bf7fedbeab4728a1e155728af9a5a55687"
+        }
+      ],
+      "nonfinite_tensors": 202,
+      "nan_parameters": 278811651,
+      "infinite_parameters": 0,
+      "floating_parameters": 278811651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "mdeberta_v3",
+      "seed": 43,
+      "valid": false,
+      "status": "invalid_nan_weights",
+      "remote_directory": "invalid/mdeberta_v3/seed_43",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1097,
+          "sha256": "2b285ae130609b90ed823311b8afcc4d9d09e9347c9b6bbae8d51a59d7da4af7"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 557647846,
+          "sha256": "2b6e808e650ad386410ac0911ba2c4136346d3d0ccb7f09daba52ace59865b7a"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 16034114,
+          "sha256": "acadd7d076a55a97edf9fb0521a0a2e9cf8cbbdd62e4d793f2aa3d1900916356"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 2928,
+          "sha256": "c12b7b3bab6cd638f70b203daf1438bf7fedbeab4728a1e155728af9a5a55687"
+        }
+      ],
+      "nonfinite_tensors": 202,
+      "nan_parameters": 278811651,
+      "infinite_parameters": 0,
+      "floating_parameters": 278811651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "mdeberta_v3",
+      "seed": 44,
+      "valid": false,
+      "status": "invalid_nan_weights",
+      "remote_directory": "invalid/mdeberta_v3/seed_44",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1097,
+          "sha256": "2b285ae130609b90ed823311b8afcc4d9d09e9347c9b6bbae8d51a59d7da4af7"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 557647846,
+          "sha256": "2b6e808e650ad386410ac0911ba2c4136346d3d0ccb7f09daba52ace59865b7a"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 16034114,
+          "sha256": "acadd7d076a55a97edf9fb0521a0a2e9cf8cbbdd62e4d793f2aa3d1900916356"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 2928,
+          "sha256": "c12b7b3bab6cd638f70b203daf1438bf7fedbeab4728a1e155728af9a5a55687"
+        }
+      ],
+      "nonfinite_tensors": 202,
+      "nan_parameters": 278811651,
+      "infinite_parameters": 0,
+      "floating_parameters": 278811651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "mdeberta_v3",
+      "seed": 45,
+      "valid": false,
+      "status": "invalid_nan_weights",
+      "remote_directory": "invalid/mdeberta_v3/seed_45",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1097,
+          "sha256": "2b285ae130609b90ed823311b8afcc4d9d09e9347c9b6bbae8d51a59d7da4af7"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 557647846,
+          "sha256": "2b6e808e650ad386410ac0911ba2c4136346d3d0ccb7f09daba52ace59865b7a"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 16034114,
+          "sha256": "acadd7d076a55a97edf9fb0521a0a2e9cf8cbbdd62e4d793f2aa3d1900916356"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 2928,
+          "sha256": "c12b7b3bab6cd638f70b203daf1438bf7fedbeab4728a1e155728af9a5a55687"
+        }
+      ],
+      "nonfinite_tensors": 202,
+      "nan_parameters": 278811651,
+      "infinite_parameters": 0,
+      "floating_parameters": 278811651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "mdeberta_v3",
+      "seed": 46,
+      "valid": false,
+      "status": "invalid_nan_weights",
+      "remote_directory": "invalid/mdeberta_v3/seed_46",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1097,
+          "sha256": "2b285ae130609b90ed823311b8afcc4d9d09e9347c9b6bbae8d51a59d7da4af7"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 557647846,
+          "sha256": "2b6e808e650ad386410ac0911ba2c4136346d3d0ccb7f09daba52ace59865b7a"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 16034114,
+          "sha256": "acadd7d076a55a97edf9fb0521a0a2e9cf8cbbdd62e4d793f2aa3d1900916356"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 2928,
+          "sha256": "c12b7b3bab6cd638f70b203daf1438bf7fedbeab4728a1e155728af9a5a55687"
+        }
+      ],
+      "nonfinite_tensors": 202,
+      "nan_parameters": 278811651,
+      "infinite_parameters": 0,
+      "floating_parameters": 278811651,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "xlm_roberta_base",
+      "seed": 42,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/xlm_roberta_base/seed_42",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 983,
+          "sha256": "45468209ef4aac3bea3e94d5cf8d58758ddaf7ee31b4caf6421623805a4653f6"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1112208084,
+          "sha256": "44d78e761cd15b964bbdeadc23ca982a0873f706831ff3d631aab8edf1676413"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 17098184,
+          "sha256": "2687cc191964de4bb7f4a43b29e7398decc0661f77e860d9c69d77a1bf6c5fdf"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 343,
+          "sha256": "5d84c938d902dbd684af806ccc920e4c99812d897b0f271eebf856361a4337f6"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 278045955,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "xlm_roberta_base",
+      "seed": 43,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/xlm_roberta_base/seed_43",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 983,
+          "sha256": "45468209ef4aac3bea3e94d5cf8d58758ddaf7ee31b4caf6421623805a4653f6"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1112208084,
+          "sha256": "75c7e423984e59ef8630a7469d79bbb1890742a313de9432f293b5d7d0ff5e94"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 17098184,
+          "sha256": "2687cc191964de4bb7f4a43b29e7398decc0661f77e860d9c69d77a1bf6c5fdf"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 343,
+          "sha256": "5d84c938d902dbd684af806ccc920e4c99812d897b0f271eebf856361a4337f6"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 278045955,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "xlm_roberta_base",
+      "seed": 44,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/xlm_roberta_base/seed_44",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 983,
+          "sha256": "45468209ef4aac3bea3e94d5cf8d58758ddaf7ee31b4caf6421623805a4653f6"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1112208084,
+          "sha256": "7d285c1075ee1128d3e83d186e2cde55c858bf3ce3f5dca9681d94d1b4df877f"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 17098184,
+          "sha256": "2687cc191964de4bb7f4a43b29e7398decc0661f77e860d9c69d77a1bf6c5fdf"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 343,
+          "sha256": "5d84c938d902dbd684af806ccc920e4c99812d897b0f271eebf856361a4337f6"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 278045955,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "xlm_roberta_base",
+      "seed": 45,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/xlm_roberta_base/seed_45",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 983,
+          "sha256": "45468209ef4aac3bea3e94d5cf8d58758ddaf7ee31b4caf6421623805a4653f6"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1112208084,
+          "sha256": "c7631a995f2e3be82bc9cc69180d4edf51c3c2ddfab7545d1dc28e315958d472"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 17098184,
+          "sha256": "2687cc191964de4bb7f4a43b29e7398decc0661f77e860d9c69d77a1bf6c5fdf"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 343,
+          "sha256": "5d84c938d902dbd684af806ccc920e4c99812d897b0f271eebf856361a4337f6"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 278045955,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    },
+    {
+      "model": "xlm_roberta_base",
+      "seed": 46,
+      "valid": true,
+      "status": "valid",
+      "remote_directory": "valid/xlm_roberta_base/seed_46",
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 983,
+          "sha256": "45468209ef4aac3bea3e94d5cf8d58758ddaf7ee31b4caf6421623805a4653f6"
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1112208084,
+          "sha256": "42daf3df113f1a7cd3d0b1c72c46942c7904fe12d17ed4ab0e85f55a359e7947"
+        },
+        {
+          "name": "tokenizer.json",
+          "size_bytes": 17098184,
+          "sha256": "2687cc191964de4bb7f4a43b29e7398decc0661f77e860d9c69d77a1bf6c5fdf"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size_bytes": 343,
+          "sha256": "5d84c938d902dbd684af806ccc920e4c99812d897b0f271eebf856361a4337f6"
+        }
+      ],
+      "nonfinite_tensors": 0,
+      "nan_parameters": 0,
+      "infinite_parameters": 0,
+      "floating_parameters": 278045955,
+      "weight_checksum_matches_validation": true,
+      "upload_status": "UPLOADED_AND_VERIFIED"
+    }
+  ],
+  "privacy": "private until redistribution permissions are verified and publication is approved",
+  "weights_modified": false,
+  "valid_checkpoints": 35,
+  "invalid_checkpoints": 5,
+  "total_checkpoint_files": 160,
+  "total_checkpoint_bytes": 25131735260,
+  "repository_url": "https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints",
+  "upload_status": "uploaded_and_verified",
+  "remote_verification": {
+    "repository_revision": "6fe528725c4f6eb20b52dd580b4a4399951d97f8",
+    "verified_checkpoint_revision": "3ec9b71e58c85257f8251c72823e3fea6c26799c",
+    "verified_at": "2026-12-18T18:19:38.497938+00:00",
+    "verified_original_files": 160,
+    "total_repository_files": 166,
+    "total_logical_bytes": 25131861033,
+    "report_url": "https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/blob/main/upload_verification.json"
+  }
+}

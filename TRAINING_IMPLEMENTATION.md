@@ -43,7 +43,7 @@ The verifier reports the five recorded mDeBERTa non-finite-loss warnings. The sa
 
 ## Repository paths and checkpoint storage
 
-Default input: `data/processed/data.xlsx`. New training output: `results/local/retraining/<model>/seed_<seed>/`. Both private input and local output are ignored by Git. Model checkpoints will be hosted separately on Hugging Face; GitHub stores the numerical results and checkpoint audit reports.
+Default input: `data/processed/data.xlsx`. New training output: `results/local/retraining/<model>/seed_<seed>/`. Both private input and local output are ignored by Git. Original checkpoints are hosted in the private [DarijaNLI-Checkpoints repository](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints). The README links every model and seed and provides download/inference instructions. GitHub stores numerical results, reports and the checksum inventory, without model weights.
 
 The training/evaluation logic matches the archived `DarijaNLI_Backup/train_nli.py`. Source comparison confirms identical abstract syntax trees after accounting for the module description and repository input/output paths. Archived source SHA-256: `8d3282e3e8d9a05dcb2de73205677d4d9417280230b8b3cd663543831869f25b`.
 

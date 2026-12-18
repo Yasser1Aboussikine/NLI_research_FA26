@@ -105,16 +105,16 @@ uv pip install -r requirements-training.txt
 
 The recorded training environment is Python 3.14.4, PyTorch 2.14.1+cu130, Transformers 5.20.1, NumPy 2.5.4, pandas 3.0.6, scikit-learn 1.9.1, CUDA 13.0 and NVIDIA A10. The lockfile specifies the separate CPU analysis environment; each run records its training environment in `metrics.json`.
 
-| `--model` | Hugging Face model identifier |
-|---|---|
-| `marbert` | `UBC-NLP/MARBERT` |
-| `marbertv2` | `UBC-NLP/MARBERTv2` |
-| `darijabert` | `SI2M-Lab/DarijaBERT` |
-| `camelbert_da` | `CAMeL-Lab/bert-base-arabic-camelbert-da` |
-| `arabicbert` | `asafaya/bert-base-arabic` |
-| `arabert` | `aubmindlab/bert-base-arabertv02` |
-| `xlm_roberta_base` | `FacebookAI/xlm-roberta-base` |
-| `mdeberta_v3` | `microsoft/mdeberta-v3-base` |
+| `--model` | Base model identifier | Original checkpoints by seed |
+|---|---|---|
+| `marbert` | `UBC-NLP/MARBERT` | [42](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbert/seed_42) · [43](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbert/seed_43) · [44](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbert/seed_44) · [45](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbert/seed_45) · [46](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbert/seed_46) |
+| `marbertv2` | `UBC-NLP/MARBERTv2` | [42](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbertv2/seed_42) · [43](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbertv2/seed_43) · [44](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbertv2/seed_44) · [45](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbertv2/seed_45) · [46](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/marbertv2/seed_46) |
+| `darijabert` | `SI2M-Lab/DarijaBERT` | [42](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/darijabert/seed_42) · [43](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/darijabert/seed_43) · [44](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/darijabert/seed_44) · [45](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/darijabert/seed_45) · [46](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/darijabert/seed_46) |
+| `camelbert_da` | `CAMeL-Lab/bert-base-arabic-camelbert-da` | [42](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/camelbert_da/seed_42) · [43](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/camelbert_da/seed_43) · [44](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/camelbert_da/seed_44) · [45](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/camelbert_da/seed_45) · [46](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/camelbert_da/seed_46) |
+| `arabicbert` | `asafaya/bert-base-arabic` | [42](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabicbert/seed_42) · [43](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabicbert/seed_43) · [44](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabicbert/seed_44) · [45](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabicbert/seed_45) · [46](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabicbert/seed_46) |
+| `arabert` | `aubmindlab/bert-base-arabertv02` | [42](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabert/seed_42) · [43](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabert/seed_43) · [44](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabert/seed_44) · [45](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabert/seed_45) · [46](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/arabert/seed_46) |
+| `xlm_roberta_base` | `FacebookAI/xlm-roberta-base` | [42](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/xlm_roberta_base/seed_42) · [43](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/xlm_roberta_base/seed_43) · [44](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/xlm_roberta_base/seed_44) · [45](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/xlm_roberta_base/seed_45) · [46](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/valid/xlm_roberta_base/seed_46) |
+| `mdeberta_v3` | `microsoft/mdeberta-v3-base` | [42](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/invalid/mdeberta_v3/seed_42) · [43](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/invalid/mdeberta_v3/seed_43) · [44](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/invalid/mdeberta_v3/seed_44) · [45](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/invalid/mdeberta_v3/seed_45) · [46](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints/tree/main/invalid/mdeberta_v3/seed_46) |
 
 Run an encoder with the experiment configuration:
 
@@ -132,6 +132,39 @@ uv run --no-sync python src/train_nli.py --model arabert --seeds 42 43 44 45 46 
 
 ## Checkpoints and file integrity
 
-Model checkpoints will be hosted separately on Hugging Face. Checkpoint directories and weight files are ignored by Git; the repository retains their audit reports alongside the experimental results.
+Original checkpoints are stored in the private [DarijaNLI-Checkpoints repository](https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints). It contains 35 finite checkpoints under `valid/` and five original mDeBERTa-v3 checkpoints under `invalid/`. Access requires an authorized Hugging Face account. The repository remains private until redistribution permissions are verified and publication is approved.
+
+The five mDeBERTa checkpoints contain NaNs in all 202 tensors (278,811,651 parameters per checkpoint). They are retained unchanged for audit and must not be used for inference or further training. All 40 weight hashes match the existing checkpoint-validation records; numerical validity is recorded separately from structural file validation. The complete file and checksum inventory is in `checkpoint_manifest.json` and the Hugging Face repository.
+
+Download one finite checkpoint using your authenticated Hugging Face session:
+
+```bash
+hf auth login
+hf download Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints --include "valid/marbert/seed_42/*" --local-dir ./checkpoints
+```
+
+Use the training environment's PyTorch and Transformers dependencies for inference:
+
+```python
+import torch
+from transformers import AutoTokenizer, AutoModelForSequenceClassification
+
+repo_id = "Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints"
+subfolder = "valid/marbert/seed_42"
+tokenizer = AutoTokenizer.from_pretrained(repo_id, subfolder=subfolder, token=True)
+model = AutoModelForSequenceClassification.from_pretrained(
+    repo_id, subfolder=subfolder, token=True, dtype=torch.float32
+)
+model.eval()
+
+# Synthetic demonstration inputs.
+inputs = tokenizer("الطالب كيقرا فالمكتبة.", "كاين واحد كيقرا.",
+                   return_tensors="pt", truncation=True, max_length=128)
+with torch.inference_mode():
+    probabilities = model(**inputs).logits.softmax(dim=-1)[0]
+print({model.config.id2label[i]: float(p) for i, p in enumerate(probabilities)})
+```
+
+For AraBERT inference, preprocess both texts with `ArabertPreprocessor(model_name="aubmindlab/bert-base-arabertv02")` before tokenization. Select other model/seed directories from the table above. Checkpoint directories and weight files are ignored by Git; no model weights are included in the GitHub repository.
 
 All 320 result files are covered by `artifact_integrity.json`. The verifier checks their SHA-256 values, all 40 run configurations, saved predictions and selected development epochs. CSV/JSON hashes normalize CRLF to LF for cross-platform verification. Historical non-finite values in metrics files are preserved as JSON `NaN` and require a tolerant parser.
