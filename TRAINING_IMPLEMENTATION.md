@@ -33,13 +33,11 @@ The implementation has been checked against every archived `metrics.json` file a
 | External evaluation | `drug_test` is null in all 40 run records |
 | Result integrity | All 320 result files match the integrity manifest |
 
-Per-run comparison records are in `training_configuration_audit.json`. Repeat the read-only verification with:
+Per-run comparison records are preserved in `training_configuration_audit.json`, with result checksums in `artifact_integrity.json` and completed CSV reports under `results/exp01_baseline/validation/` and `validation_original/`.
 
-```bash
-uv run --locked python src/verify_submission.py
-```
+Reproduce the evaluation checks with `notebooks/exp01_results_validation.ipynb` in the locked analysis environment. The notebook runs directly from the public metadata and results, and also supports authorized full-data validation using the manual file-placement instructions in the README. Execute it in a separate working copy to preserve existing reports.
 
-The verifier reports the five recorded mDeBERTa non-finite-loss warnings. The saved run records and validation notebooks retain their constant-prediction diagnostics and failed-run status.
+The saved run records and validation notebook retain the five mDeBERTa non-finite-loss warnings, constant-prediction diagnostics and failed-run status. `src/exp01_verify_checkpoints.py` remains available for local structural and checksum checks of original checkpoints; the README documents its expected paths and report output.
 
 ## Repository paths and checkpoint storage
 

@@ -8,12 +8,9 @@ Moroccan Darija natural language inference research by Yasser Aboussikine, super
 
 ```text
 data/processed/exp01_pair_metadata.csv    Public benchmark metadata
-notebooks/exp01_quantitative_analysis.ipynb                   Finalized EDA and quantitative analysis
+notebooks/exp01_quantitative_analysis.ipynb  Finalized EDA and quantitative analysis
 notebooks/exp01_results_validation.ipynb  Finalized results validation
 src/train_nli.py                         Training and evaluation entry point
-src/verify_submission.py                 Read-only configuration/integrity checks
-src/import_exp01_local.py                Import authorized full-data artifacts
-src/export_exp01_public.py               Export public label-level results
 src/exp01_verify_checkpoints.py          Local checkpoint verification
 results/exp01_baseline/<model>/seed_*/   Run metrics, predictions and histories
 results/exp01_baseline/<model>/*.csv     Model and group summaries
@@ -73,27 +70,27 @@ Use Python 3.11 with the committed analysis environment:
 
 ```bash
 uv sync --locked --python 3.11
-uv run --locked python src/verify_submission.py
 uv run --locked jupyter lab
 ```
 
 Alternatively, install the analysis dependencies with `pip install -r requirements.txt` in a Python 3.11 environment.
 
-Open `notebooks/exp01_quantitative_analysis.ipynb` for dataset analysis and `notebooks/exp01_results_validation.ipynb` for validation of 11,240 predictions, classification reports, confusion matrices, group metrics, checkpoint selection and seed aggregation. Run from the repository root or `notebooks/`. The validation notebook writes derived validation CSVs; run it in a copy when preserving every archived file byte-for-byte. `src/verify_submission.py` performs read-only checks.
+Open `notebooks/exp01_quantitative_analysis.ipynb` for dataset analysis and `notebooks/exp01_results_validation.ipynb` for validation of 11,240 predictions, classification reports, confusion matrices, group metrics, checkpoint selection and seed aggregation. Run from the repository root or `notebooks/`. The validation notebook writes derived validation CSVs; run it in a copy when preserving every archived file byte-for-byte. Existing validation reports and integrity manifests preserve the completed checks.
 
 ## Dataset access
 
 `data/processed/exp01_pair_metadata.csv` provides the 954 pair IDs, labels, rules, subsets and original split assignments. Narrative text, source-post IDs, the original workbook and full-text predictions remain in authorized local storage and are excluded from Git.
 
-Obtain the original benchmark data through the research maintainer or supervisor. Place the workbook at `data/processed/data.xlsx`, or import the workbook and all 40 full prediction files from an authorized backup:
+The public metadata and public result files are sufficient to run both notebooks in public-data mode. For full-data validation, obtain authorized original data from the research maintainer or supervisor and place the files manually:
 
-```bash
-uv run --locked python src/import_exp01_local.py /path/to/original-backup.zip
-```
+1. Place the original workbook at `data/processed/data.xlsx`.
+2. Copy the original eight model result directories into `results/local/exp01_baseline/`, preserving `<model>/seed_<seed>/` paths for seeds 42–46. Each seed directory must contain `metrics.json`, `test_predictions.csv`, `training_history.csv`, `classification_report.csv`, `confusion_matrix.csv`, `test_by_rule.csv` and `test_by_subset.csv`.
+3. Preserve each model directory's `seed_results.csv`, `mean_std.csv`, `rule_mean_std.csv` and `subset_mean_std.csv`. Omit `best_model/` directories; weights are not required for notebook validation.
+4. Open the validation notebook and confirm that its first output selects full local validation. All 40 original full-text prediction files and the workbook must be present for that mode.
 
-Original workbook SHA-256: `90506bb7343b0ffbb33e21a9147cbcee8cf69b07e1df58fea82540e924d066d3`.
+The authorized university OneDrive backup contains the workbook and model result directories under `DarijaNLI_Backup/`. Copy the files into the locations above without changing the original backup or replacing public result files.
 
-The local university OneDrive `archive.zip` containing `DarijaNLI_Backup/` is compatible with the importer. Full-data validation uses `results/local/exp01_baseline/`; these files remain ignored by Git.
+Original workbook SHA-256: `90506bb7343b0ffbb33e21a9147cbcee8cf69b07e1df58fea82540e924d066d3`. The workbook and `results/local/` remain ignored by Git; keep private narratives and full-text predictions out of the public repository.
 
 ## Train the encoders
 
@@ -167,4 +164,12 @@ print({model.config.id2label[i]: float(p) for i, p in enumerate(probabilities)})
 
 For AraBERT inference, preprocess both texts with `ArabertPreprocessor(model_name="aubmindlab/bert-base-arabertv02")` before tokenization. Select other model/seed directories from the table above. Checkpoint directories and weight files are ignored by Git; no model weights are included in the GitHub repository.
 
-All 320 result files are covered by `artifact_integrity.json`. The verifier checks their SHA-256 values, all 40 run configurations, saved predictions and selected development epochs. CSV/JSON hashes normalize CRLF to LF for cross-platform verification. Historical non-finite values in metrics files are preserved as JSON `NaN` and require a tolerant parser.
+All 320 result files are covered by `artifact_integrity.json`. Completed configuration comparisons are recorded in `training_configuration_audit.json`; the existing CSV reports under `results/exp01_baseline/validation/` and `validation_original/` preserve per-run, aggregate and checkpoint checks. The results-validation notebook reproduces the metric, checkpoint-selection and summary comparisons. CSV/JSON integrity hashes normalize CRLF to LF for cross-platform verification. Historical non-finite values in metrics files are preserved as JSON `NaN` and require a tolerant parser.
+
+To rerun the retained checkpoint audit, use a separate working copy and manually place the four original files (`model.safetensors`, `config.json`, `tokenizer.json`, `tokenizer_config.json`) at `results/exp01_baseline/<model>/seed_<seed>/best_model/` for all eight models and seeds 42–46. Both valid and invalid checkpoint groups must be mapped from their Hugging Face folders to those paths. The `best_model/` directories are ignored by Git.
+
+```bash
+uv run --locked python src/exp01_verify_checkpoints.py
+```
+
+This script checks file presence, JSON readability, safetensors structure, tensor counts and SHA-256 values. It writes `results/exp01_baseline/validation/checkpoint_validation.csv`, so use the working copy to preserve the submission's existing report. A structural `PASSED` result does not imply finite weights; the five mDeBERTa NaN checkpoints remain classified as invalid in `checkpoint_manifest.json`.
