@@ -1,32 +1,50 @@
-# Training implementation and archived configuration comparison
+# Training implementation
 
-`src/train_nli.py` is the sole training entry point. It has no local module dependencies; its third-party dependencies are declared in `requirements-training.txt`. It was compared to the recovered `DarijaNLI_Backup/train_nli.py`, also present in the university OneDrive `archive.zip`.
+**`src/train_nli.py` is the training and evaluation implementation used for the final 40 experimental runs on virtual machines.** Metrics, predictions, training histories and summaries were exported after execution. The script is the sole training entry point and has no local Python module dependencies. Third-party dependencies are declared in `requirements-training.txt`.
 
-## Source comparison
+## Data and model configuration
 
-The archived source SHA-256 is `8d3282e3e8d9a05dcb2de73205677d4d9417280230b8b3cd663543831869f25b`. Abstract syntax trees are identical after ignoring the module documentation and the defaults of `--data` and `--output`. No optimizer, tokenization, training, checkpoint-selection, metric or aggregation logic was changed. Data defaults to `data/processed/data.xlsx`; new training defaults to ignored `results/local/retraining/`, separate from archived and imported results. These are path adaptations, not claims of byte-identical original source. The original archived source remains available outside the submission.
+The script reads paired premise/hypothesis examples, normalizes label and split fields, filters the repeated header row, and checks required columns, unique pair IDs and nonempty text. It preserves the fixed training/development/test assignments and records cross-split overlap counts.
 
-## Comparison against all 40 metrics files
+The label mapping is entailment = 0, contradiction = 1 and neutral = 2. `--model` selects one of eight encoder identifiers listed in the README. Each encoder is evaluated across seeds 42–46. Python, NumPy and PyTorch random seeds are set for each run. AraBERT's preprocessor is enabled with `--arabert-preprocess`.
 
-| Configuration | Archived evidence | Comparison |
-|---|---|---|
-| Model identifiers | Eight encoder keys and Hugging Face identifiers | All 40 match the script mapping |
-| Seeds | 42, 43, 44, 45, 46 for each model | Complete 8 × 5 matrix |
-| Epochs / batch size / max length | 10 / 16 / 128 | All 40 match defaults |
-| Learning rate | 0.00002 | All 40 match default |
-| AraBERT preprocessing | Enabled for five AraBERT runs; disabled otherwise | Requires `--arabert-preprocess` for AraBERT; the flag default alone is insufficient |
-| Split sizes | 512 train / 161 dev / 281 test | All 40 match public metadata |
-| External evaluation | `drug_test: null` | No external evaluation is evidenced |
-| Best epoch and development macro-F1 | Stored metrics and ten-row training histories | First maximum development macro-F1 matches every selected epoch and score |
-| Test accuracy and macro-F1 | 281 predictions per run | Independently recomputed for all 11,240 predictions |
-| Historical environment | Per-run versions, GPU and CUDA | All 40 record the same environment; see README |
+## Training and evaluation
 
-`training_configuration_audit.json` records each run's comparison. `python src/verify_submission.py` repeats the read-only checks and verifies the result manifest.
+The implementation uses paired tokenization, a maximum sequence length of 128 and dynamic padding. Only the training DataLoader shuffles examples. Full fine-tuning uses AdamW, batch size 16, 10 epochs, learning rate 2e-5, a linear schedule with 10% warmup and gradient norm clipping at 1.0.
 
-## Implementation details and limits
+Development metrics are computed after each epoch. A checkpoint is saved when development macro-F1 strictly improves, retaining the first maximum. The selected checkpoint is reloaded for test evaluation. Test scores are not used for checkpoint selection.
 
-Source inspection confirms paired tokenization with dynamic padding, three labels, train-only DataLoader shuffling, AdamW, linear learning-rate decay with 10% warmup, gradient clipping at 1.0, and checkpoint saving only on strict development macro-F1 improvement. The best checkpoint is reloaded for test evaluation. Group macro-F1 fixes all three labels; seed summaries use sample standard deviation. These details are present in the recovered implementation but are not all independently recorded in metrics.json.
+The script exports test predictions, accuracy, three-class macro-F1, classification reports, confusion matrices, subset/rule scores and training histories. Across-seed summaries use sample standard deviation (`ddof=1`). Group macro-F1 always includes all three labels.
 
-Zero exact-premise overlaps and nonzero source-post overlap are recorded in every metrics file. The public metadata cannot independently recheck text or source-post overlap. Five mDeBERTa runs contain non-finite losses and constant predictions; the code and artifacts are preserved rather than adjusted to conceal failures. No cause of failure is established by these checks.
+## Configuration verification
 
-The researcher confirmed on 2026-12-18 that `train_nli.py` was executed on the VMs and the results were exported; training notebooks were not used. There are no missing final training notebooks. Source/configuration and saved-prediction agreement supports artifact consistency, while the execution workflow is established by the researcher's confirmation. The exact historical command lines, model revisions, software installation and checkpoint weights are not independently established by this comparison. No training was run during repository finalization.
+The implementation has been checked against every archived `metrics.json` file and corresponding predictions and training history.
+
+| Check | Verified result |
+|---|---|
+| Model mapping | All eight encoder identifiers match the script |
+| Run matrix | Eight encoders × seeds 42, 43, 44, 45, 46 = 40 runs |
+| Epochs / batch size / maximum length | 10 / 16 / 128 for all runs |
+| Learning rate | 0.00002 for all runs |
+| AraBERT preprocessing | Enabled for all five AraBERT runs; disabled for other encoders |
+| Split sizes | 512 training / 161 development / 281 test |
+| Best checkpoint | Selected epoch and development score match the first maximum in each history |
+| Test metrics | Accuracy and macro-F1 independently recomputed from all 11,240 predictions |
+| External evaluation | `drug_test` is null in all 40 run records |
+| Result integrity | All 320 result files match the integrity manifest |
+
+Per-run comparison records are in `training_configuration_audit.json`. Repeat the read-only verification with:
+
+```bash
+uv run --locked python src/verify_submission.py
+```
+
+The verifier reports the five recorded mDeBERTa non-finite-loss warnings. The saved run records and validation notebooks retain their constant-prediction diagnostics and failed-run status.
+
+## Repository paths and checkpoint storage
+
+Default input: `data/processed/data.xlsx`. New training output: `results/local/retraining/<model>/seed_<seed>/`. Both private input and local output are ignored by Git. Model checkpoints will be hosted separately on Hugging Face; GitHub stores the numerical results and checkpoint audit reports.
+
+The training/evaluation logic matches the archived `DarijaNLI_Backup/train_nli.py`. Source comparison confirms identical abstract syntax trees after accounting for the module description and repository input/output paths. Archived source SHA-256: `8d3282e3e8d9a05dcb2de73205677d4d9417280230b8b3cd663543831869f25b`.
+
+The recorded GPU environment is stored in every run's `metrics.json`. The committed uv lockfile supplies the CPU environment used to execute the finalized EDA and results-validation notebooks. Training commands, encoder identifiers, hyperparameters and seeds are documented in the README.

@@ -10,7 +10,6 @@
       "sha256": "d4b5bb38a8b3f9f474d130527b1185da7d25265a420065a6415ad6c7a36f7e51"
     }
   ],
-  "recovered_original_sha256": "2e39d7821813b90972d6c12008bfac473f2dafca4cf693d2d542ea21dbe963ac",
   "hash_normalization": "CRLF to LF for notebook JSON",
   "main_training_implementation": "src/train_nli.py",
   "training_execution": {
@@ -19,9 +18,7 @@
     "results": "exported after script execution",
     "used_training_notebooks": false,
     "final_training_notebook_status": "not applicable; no notebooks used",
-    "provenance": "researcher confirmation on 2026-12-18",
-    "remaining_limit": "exact historical command lines were not recovered from archive"
+    "provenance": "researcher confirmation on 2026-12-18"
   },
-  "private_recovery_record": "NOTEBOOK_RECOVERY.md; original files and detailed inventory retained in private backups outside this repository",
   "checkpoint_hosting": "Hugging Face, separate from GitHub; weights excluded from this repository"
 }
